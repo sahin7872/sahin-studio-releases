@@ -2,10 +2,13 @@
   "version": "3.0.0",
   "name": "Sahin Studio v3.0.0",
   "releaseDate": "2026-12-28",
-  "changelog": "Sahin Studio v3.0.0 — Protected release with Auto-Updater & License Security.",
+  "changelog": "Official protected release with 1-Click Installer, Auto-Updater, Ed25519 License System, and zero user data.",
   "downloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.0/sahin-studio-update-v3.0.0.zip",
-  "sha256": "470621f18fc7b8632640012e61c7ff80363e7b11d7a86a212c16714e58165772",
-  "sizeBytes": 204977909,
+  "sha256": "51dcaf9816214de3a77c2628c87e55d3d36c88bca27d97a0bab3d5fa3e2ed459",
+  "sizeBytes": 204983726,
   "minVersion": "1.0.0",
-  "protectedBuild": true
+  "protectedBuild": true,
+  "cleanDownloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.0/Sahin-Studio-Clean-v3.0.0.zip",
+  "cleanSha256": "d2e7596305252e42ddf6898260684c3490195ace998f9190dcd93a6095b2b4c2",
+  "cleanSizeBytes": 219721856
 }
