@@ -1,14 +1,14 @@
 {
-  "version": "3.0.4",
-  "name": "Sahin Studio v3.0.4",
+  "version": "3.0.5",
+  "name": "Sahin Studio v3.0.5",
   "releaseDate": "2026-12-28",
-  "changelog": "v3.0.4: Enterprise License Activation screen with auto-formatting SHN key box, built-in Update Now bar, and automatic GitHub key registry sync.",
-  "downloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.4/sahin-studio-update-v3.0.4.zip",
-  "sha256": "f1c40e9ed119bef74a6e978829651d83485d70cba854723e9a7a8b6ac332b322",
-  "sizeBytes": 1938323,
+  "changelog": "v3.0.5: Fresh installs start 100% empty (zero hardcoded personal groups or paths), pre-launch Chromium C++ kernel check with 1-click auto-download prompt, and visible launch error logging.",
+  "downloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.5/sahin-studio-update-v3.0.5.zip",
+  "sha256": "fa022a8109384d0dbdad454d041154b99c2cbd32587ee8db54c0f4dc0401efa7",
+  "sizeBytes": 1932983,
   "minVersion": "1.0.0",
   "protectedBuild": true,
-  "cleanDownloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.4/Sahin-Studio-Clean-v3.0.4.zip",
-  "cleanSha256": "33c0fab4989e5c52b78331ed250c37b2ed1e1ce0cc079f64acb5d261b4d569ba",
-  "cleanSizeBytes": 219738802
+  "cleanDownloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.5/Sahin-Studio-Clean-v3.0.5.zip",
+  "cleanSha256": "6eb7ab623a416b21d8c9365c7ed48478ca7b087e134448956e2047bc49bc9395",
+  "cleanSizeBytes": 219733462
 }
