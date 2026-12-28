@@ -1,14 +1,14 @@
 {
-  "version": "3.0.1",
-  "name": "Sahin Studio v3.0.1",
+  "version": "3.0.2",
+  "name": "Sahin Studio v3.0.2",
   "releaseDate": "2026-12-28",
-  "changelog": "v3.0.1: Full-screen Ed25519 License Activation Gate, Backup & Google Drive auto-sync + 1-click Restore, First-Run Backup Restore wizard, and 6-Month license plan.",
-  "downloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.1/sahin-studio-update-v3.0.1.zip",
-  "sha256": "b93bdfe61df0ced2663d8a874c5f50210780662d02bea69a0ae3520f65f115ec",
-  "sizeBytes": 204997834,
+  "changelog": "v3.0.2: Lightweight fast auto-updates (fixes EBUSY update loop), live dynamic version badge, and 100% English UI.",
+  "downloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.2/sahin-studio-update-v3.0.2.zip",
+  "sha256": "74faa144b557ff8f0a66afe2a3b47b4fc8eb25291c6665bb33dfdbb9cd99a229",
+  "sizeBytes": 1936013,
   "minVersion": "1.0.0",
   "protectedBuild": true,
-  "cleanDownloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.1/Sahin-Studio-Clean-v3.0.1.zip",
-  "cleanSha256": "f7a74d9127ae4fb1b5f7d635a3ad389520a901184fc33a78269f553583cf6f53",
-  "cleanSizeBytes": 219735964
+  "cleanDownloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.2/Sahin-Studio-Clean-v3.0.2.zip",
+  "cleanSha256": "6accec0e4d3b89cf732ab6fa9c0a7058b83ba4f56043ff74082712aa62043e5f",
+  "cleanSizeBytes": 219736492
 }
