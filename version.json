@@ -1,14 +1,14 @@
 {
-  "version": "3.0.6",
-  "name": "Sahin Studio v3.0.6",
+  "version": "3.0.7",
+  "name": "Sahin Studio v3.0.7",
   "releaseDate": "2026-12-29",
-  "changelog": "v3.0.6: Fresh-PC Proton VPN diagnostics & reliability (Auth OK/MISSING live badge, exact 502/504 bridge error logging, auto session backup, wider JWT parser, windowsHide:false).",
-  "downloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.6/sahin-studio-update-v3.0.6.zip",
-  "sha256": "280f5c715005b1c1ccc8dc6f4938b58280f5c52bfb89fd148faa11882ef90b78",
-  "sizeBytes": 1931412,
+  "changelog": "v3.0.7: CRITICAL FIX for fresh PCs — fixed double-nested Proton VPN credentials ({ credentials: { Username, Password, Expire } }) & session object unwrapping so [Auth: OK] activates immediately on first connect!",
+  "downloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.7/sahin-studio-update-v3.0.7.zip",
+  "sha256": "04be9fd5929702a47acbdeade2267363136cc7d60082436397be89e673d19486",
+  "sizeBytes": 1934967,
   "minVersion": "1.0.0",
   "protectedBuild": true,
-  "cleanDownloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.6/Sahin-Studio-Clean-v3.0.6.zip",
-  "cleanSha256": "a7cfa66947a73474acc6481c69fae86dcceaa71989c357da6f462f295274ed82",
-  "cleanSizeBytes": 219731891
+  "cleanDownloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.7/Sahin-Studio-Clean-v3.0.7.zip",
+  "cleanSha256": "2e411cbc10cf45677be2b151c522a48f0b0ace2a8e564708bae91be3d08c5e9e",
+  "cleanSizeBytes": 219735581
 }
