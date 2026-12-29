@@ -1,14 +1,14 @@
 {
-  "version": "3.0.5",
-  "name": "Sahin Studio v3.0.5",
-  "releaseDate": "2026-12-28",
-  "changelog": "v3.0.5: Fresh installs start 100% empty (zero hardcoded personal groups or paths), pre-launch Chromium C++ kernel check with 1-click auto-download prompt, and visible launch error logging.",
-  "downloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.5/sahin-studio-update-v3.0.5.zip",
-  "sha256": "fa022a8109384d0dbdad454d041154b99c2cbd32587ee8db54c0f4dc0401efa7",
-  "sizeBytes": 1932983,
+  "version": "3.0.6",
+  "name": "Sahin Studio v3.0.6",
+  "releaseDate": "2026-12-29",
+  "changelog": "v3.0.6: Fresh-PC Proton VPN diagnostics & reliability (Auth OK/MISSING live badge, exact 502/504 bridge error logging, auto session backup, wider JWT parser, windowsHide:false).",
+  "downloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.6/sahin-studio-update-v3.0.6.zip",
+  "sha256": "280f5c715005b1c1ccc8dc6f4938b58280f5c52bfb89fd148faa11882ef90b78",
+  "sizeBytes": 1931412,
   "minVersion": "1.0.0",
   "protectedBuild": true,
-  "cleanDownloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.5/Sahin-Studio-Clean-v3.0.5.zip",
-  "cleanSha256": "6eb7ab623a416b21d8c9365c7ed48478ca7b087e134448956e2047bc49bc9395",
-  "cleanSizeBytes": 219733462
+  "cleanDownloadUrl": "https://github.com/sahin7872/sahin-studio-releases/releases/download/v3.0.6/Sahin-Studio-Clean-v3.0.6.zip",
+  "cleanSha256": "a7cfa66947a73474acc6481c69fae86dcceaa71989c357da6f462f295274ed82",
+  "cleanSizeBytes": 219731891
 }
