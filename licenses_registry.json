@@ -1,8 +1,16 @@
 {
   "payload": {
     "v": 1,
-    "updatedAt": "2027-01-01T18:07:21.006Z",
+    "updatedAt": "2027-01-01T18:08:15.981Z",
     "entries": {
+      "88a629016cd8994640c2981e9a7bdebb16e1b3a6429c3817e43bed9ecd9a2066": {
+        "id": "LIC-7668B45C",
+        "plan": "ANNUAL",
+        "hwid": "ANY",
+        "exp": "2028-01-01",
+        "maxProfiles": "UNLIMITED",
+        "revoked": false
+      },
       "889c155ad58c6b48bdae359d868fb24425041fa70c3ec2e1f2d90160de0a827b": {
         "id": "LIC-389FB850",
         "plan": "ANNUAL",
@@ -37,5 +45,5 @@
       }
     }
   },
-  "signature": "TZJpu0k68pORFuGHE3rUG8NG2bNGLWEGgGrY5CcNnD7SS2yStXjFkOuattCxIA8AMuDjMcYwvEH4FUVkbExOCA"
+  "signature": "2PGRgKJNSMghEetqUS1x1_2zbC9rYfvvfhGGno3LnjE0Uq_XpFKjyi3ITAwBu_Xg3OjBV_Pw_xD_Bhul2Zw-Bw"
 }
